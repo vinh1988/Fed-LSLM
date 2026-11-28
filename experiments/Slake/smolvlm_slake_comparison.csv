@@ -1,0 +1,8 @@
+Method,Closed Acc,Open Exact Match,Open BLEU,Open ROUGE-L,Open BERTScore,Hallucination Rate
+Centralized Methods
+centralize (NoRAG baseline),0.8646,0.8407,0.2131,0.8758,0.9846,0.1261
+centralized_kd_cot,0.8052,0.7666,0.1554,0.7728,0.9731,0.1244
+centralized_kd_nocot,0.8052,0.7545,0.1545,0.7693,0.9724,0.1289
+,Federated Methods (K=3, alpha=0.5)
+fl_kd_cot,0.7838,0.7744,0.1934,0.8317,0.9797,0.1858
+fl_kd_nocot,0.7910,0.7555,0.1555,0.7726,0.9728,0.1256
